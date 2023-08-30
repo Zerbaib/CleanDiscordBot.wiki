@@ -1,0 +1,34 @@
+# 🚀 Commands
+- __**[For users](#%EF%B8%8F-for-users)**:__
+  - **📈 Rank**:
+    - [``/rank``](#)
+    - [``/leaderboard``](#)
+  - **🪙 Casino**:
+    - [``/balance``](#)
+    - [``/baltop``](#)
+    - [``/earn``](#)
+    - [``/bet``](#)
+    - [``/dice``](#)
+    - [``/caster``](#)
+    - [``/slot``](#)
+  - **🪅 Games**:
+    - [``/findnumber``](#findnumber)
+    - [``/guess``](#guess-number)
+    - [``/rps``](#)
+
+- __**[For staffs](#-for-staffs)**:__
+  - **🔨 Moderation**:
+    - [``/nick``](#nick-user-nick)
+    - [``/clear``](#clear-number)
+    - [``/mute``](#mute-user-reason)
+    - [``/kick``](#kick-user-reason)
+    - [``/ban``](#ban-user-reason)
+  - **🔧 Management**:
+    - [``/addemoji``](#addemoji-emoji-name)
+
+- __**[For owner](#-for-owner)**:__
+  - **🔧 Power**:
+    - [``/check``](#check)
+    - [``/update``](#update)
+    - [``/restart``](#restart)
+    - [``/stop``](#stop)
