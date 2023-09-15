@@ -2,50 +2,70 @@
 
 Welcome to the Installation Guide !
 
-## Prerequisites
+## Here we check 3 version of the install
+- 1 With Pterodactyl
+- 2 With Docker
+- 3 Normal install
 
-Before you start the installation process, make sure you have the following prerequisites:
+## Pterodactyl install
+### Prerequis
+- Pterodactyl server
+- Admin acces
+- 100% of CPU
+- 512Mo of RAM
+- 2048Mo or more of storage
 
-- [Python](https://www.python.org/downloads/) (Version 3.11 or higher)
-- [Git](https://git-scm.com/downloads)
+### Step 1
+Go to you admin panel (`http://<your ptero ip>/admin`)
 
-## Installation Steps
+### Step 2
+Go to the nests manager (`http://<your ptero ip>/admin/nests`)
 
-1. **Clone the Repository**
+and select 
+![image](https://github.com/Zerbaib/CleanDiscordBot/assets/81523999/afd109d1-dc78-4eb8-ba27-89330f03f422)
 
-    Open your terminal and run the following command to clone the repository:
+Choose [this file](https://raw.githubusercontent.com/Zerbaib/CleanDiscordBot/main/build/pterodactyl-egg/CleanBotDiscord-egg.json)
 
-    ```bash
-    https://github.com/Zerbaib/CleanDiscordBot.git
-    ```
+### Step 3
+Set Discord nests:
 
-2. **Navigate to the Project Directory**
+![image](https://github.com/Zerbaib/CleanDiscordBot/assets/81523999/e3e4c299-92fc-41ce-8ea7-cb2bb93c742b)
 
-    Change your current directory to the project directory:
+And click on import
 
-    ```bash
-    cd CleanDiscordBot
-    ```
+### Step 4
+Create a server with this egg:
+- Go on `http://<your ptero ip>/admin/servers`
+- Click on 
+![image](https://github.com/Zerbaib/CleanDiscordBot/assets/81523999/059fc102-1c7f-42e3-907d-0630821e486b)
 
-3. **Install Dependencies**
+And put:
+- Server name: your bot name
+- Server Owner: your profile
+- Allocation Management: what you want
+- No need db
+- CPU: 100%
+- RAM: 512Mo
+- Storage: 2048Mo
+- Enable OOM killer: True
+- For the nests configuration set:
 
-    Install the required Python packages using the following command:
+![image](https://github.com/Zerbaib/CleanDiscordBot/assets/81523999/2ec11a8b-0d3d-4a92-a8b4-d6f053540751)
 
-    ```bash
-    pip install -r requirements.txt
-    ```
+- You can now create the server (ps: If the argument is not tell here do not touch it)
 
-4. **Configure the Bot**
+the install as now running
 
-    The config is very simple you have some input at the first launch and you have just to complet it:
-    IF you don't have or don't want an id set `123456789` same for API key
+### Step 5
+Config the bot at the startup
 
-5. **Run the Bot**
+You have many question for the config in the console:
 
-    Run the bot using the following command:
+![image](https://github.com/Zerbaib/CleanDiscordBot/assets/81523999/3fde2229-896d-459e-9f65-37fa52247be3)
 
-    ```bash
-    python main.py
-    ```
+You just need to put the var.
+**IF YOU DON'T WANT USE A CHANNEL ID OR YOUR API SET `132465789` VALUE**
 
-Congratulations! Your bot should now be up and running.
+### Step 6
+You can now kill the bot and start it and done !
+
